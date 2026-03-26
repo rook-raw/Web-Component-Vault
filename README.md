@@ -6,13 +6,13 @@ Web component vault for Rook Barber Photography. Pixieset website components, Bu
 
 | # | Folder | Purpose | Deployment |
 |---|---|---|---|
-| I | Live-On-Bunny/ | Files served via Bunny CDN | Auto-deployed via GitHub Actions on push to main |
-| II | global/ | Site-wide code (nav, header, footer) | Reference — HTML pasted into Pixieset |
-| III | pages/ | Full page templates | Reference — HTML pasted into Pixieset |
-| IV | components/ | Reusable UI pieces (modals, cards, forms) | Reference — HTML pasted into Pixieset |
-| V | sections/ | Full-width page blocks | Reference — HTML pasted into Pixieset |
-| VI | embeds/ | Third-party integrations | Reference — HTML pasted into Pixieset |
-| VII | _shared/ | Brand tokens, utilities | Reference — shared CSS variables |
+| I | I-Live-On-Bunny/ | Files served via Bunny CDN | Auto-deployed via GitHub Actions on push to main |
+| II | II-global/ | Site-wide code (nav, header, footer) | Reference — HTML pasted into Pixieset |
+| III | III-pages/ | Full page templates | Reference — HTML pasted into Pixieset |
+| IV | IV-components/ | Reusable UI pieces (modals, cards, forms) | Reference — HTML pasted into Pixieset |
+| V | V-sections/ | Full-width page blocks | Reference — HTML pasted into Pixieset |
+| VI | VI-embeds/ | Third-party integrations | Reference — HTML pasted into Pixieset |
+| VII | VII-shared/ | Brand tokens, utilities | Reference — shared CSS variables |
 
 ## Deployment flow
 
@@ -26,7 +26,7 @@ Web component vault for Rook Barber Photography. Pixieset website components, Bu
 
 2. `rb-loader.js` runs from Pixieset's global footer (via Bunny CDN), reads the ticket, and injects the requested styling family + components.
 
-3. Pushing changes to `I. Live-On-Bunny/` auto-deploys to Bunny CDN and purges the cache.
+3. Pushing changes to `I-Live-On-Bunny/` auto-deploys to Bunny CDN and purges the cache.
 
 ## Component catalog
 
