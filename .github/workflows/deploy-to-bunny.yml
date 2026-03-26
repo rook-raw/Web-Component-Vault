@@ -1,0 +1,23 @@
+name: Deploy to Bunny CDN
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'I. Live-On-Bunny/**'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Deploy to Bunny Storage
+        uses: ayeressian/bunnycdn-storage-deploy@v2.4.3
+        with:
+          source: "I. Live-On-Bunny"
+          destination: ""
+          storageZoneName: "${{ secrets.BUNNY_STORAGE_NAME }}"
+          storagePassword: "${{ secrets.BUNNY_STORAGE_PASSWORD }}"
+          accessKey: "${{ secrets.BUNNY_API_KEY }}"
+          pullZoneId: "${{ secrets.BUNNY_PULL_ZONE_ID }}"
